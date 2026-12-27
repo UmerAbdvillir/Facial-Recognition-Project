@@ -1,2 +1,5 @@
 Read the project description and starting data preparation. 16-12-2026
 https://www.kaggle.com/datasets/jessicali9530/lfw-dataset LFW dataset link kaggle. 23-12-2026
+Took my own images for enrollment.
+Did EDA and trained the model.
+Integrated the web application fetauring image, video and webcam processing. 27-12-2026
